@@ -1,0 +1,26 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# Local configuration and secrets (.env.example is committed on purpose)
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Pipeline logs
+logs/
+*.log
+
+# Temporary or backup files
+*.bak
+*.tmp
+
+# IDE-specific files
+.vscode/
+.idea/
